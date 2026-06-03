@@ -1,0 +1,10 @@
+real-time-system-monitor/
+│
+├── README.md
+├── requirements.txt
+├── monitor.py
+├── config.py
+├── alerts/
+│   └── alerts.log
+└── dashboard/
+    └── metrics.json
